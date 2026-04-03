@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Course Landing Page</title>
+</head>
+<body>
+
+    <h1>Online Courses</h1>
+
+    <p>Cart Items: <span id="cart-count">0</span></p>
+    <p>Total Price: <span id="total">0</span></p>
+
+    <!-- Course Buttons -->
+    <button onclick="addToCart('Web Development', 500); showMessage(); clickCounter();">
+        Add Web Dev Course
+    </button>
+
+    <button onclick="addToCart('Graphic Design', 300); showMessage(); clickCounter();">
+        Add Graphic Design Course
+    </button>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
